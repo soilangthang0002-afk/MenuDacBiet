@@ -1,0 +1,6 @@
+{
+  "name": "Xoay Vòng Thực Đơn 3 Món",
+  "description": "Ứng dụng cá nhân xoay vòng thực đơn 3 món theo mùa, hoạt động offline trên iPhone với IndexedDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
